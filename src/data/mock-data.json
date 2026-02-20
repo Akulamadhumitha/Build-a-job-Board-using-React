@@ -1,0 +1,29 @@
+{
+  "jobs": [
+    { "id": 1, "title": "Senior Frontend Developer", "companyId": 1, "location": "New York", "jobType": "Remote", "salary": 150000, "experienceLevel": "Senior", "skills": ["React","TypeScript"], "postedDate": "2023-10-26T10:00:00Z" },
+    { "id": 2, "title": "Junior Backend Developer", "companyId": 2, "location": "San Francisco", "jobType": "Onsite", "salary": 90000, "experienceLevel": "Junior", "skills": ["Node","MongoDB"], "postedDate": "2023-10-20T10:00:00Z" },
+    { "id": 3, "title": "Full Stack Engineer", "companyId": 1, "location": "Remote", "jobType": "Hybrid", "salary": 120000, "experienceLevel": "Mid", "skills": ["React","Node"], "postedDate": "2023-10-15T10:00:00Z" },
+    { "id": 4, "title": "UI Designer", "companyId": 3, "location": "Boston", "jobType": "Onsite", "salary": 80000, "experienceLevel": "Junior", "skills": ["Figma"], "postedDate": "2023-10-14T10:00:00Z" },
+    { "id": 5, "title": "DevOps Engineer", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 140000, "experienceLevel": "Senior", "skills": ["AWS","Docker"], "postedDate": "2023-10-12T10:00:00Z" },
+    { "id": 6, "title": "QA Engineer", "companyId": 3, "location": "Chicago", "jobType": "Hybrid", "salary": 70000, "experienceLevel": "Junior", "skills": ["Testing"], "postedDate": "2023-10-11T10:00:00Z" },
+    { "id": 7, "title": "Product Manager", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 130000, "experienceLevel": "Senior", "skills": ["Management"], "postedDate": "2023-10-10T10:00:00Z" },
+    { "id": 8, "title": "Data Analyst", "companyId": 2, "location": "Austin", "jobType": "Onsite", "salary": 95000, "experienceLevel": "Mid", "skills": ["SQL"], "postedDate": "2023-10-09T10:00:00Z" },
+    { "id": 9, "title": "React Developer", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 115000, "experienceLevel": "Mid", "skills": ["React"], "postedDate": "2023-10-08T10:00:00Z" },
+    { "id": 10, "title": "System Admin", "companyId": 3, "location": "Denver", "jobType": "Onsite", "salary": 85000, "experienceLevel": "Mid", "skills": ["Linux"], "postedDate": "2023-10-07T10:00:00Z" },
+    { "id": 11, "title": "Backend Engineer", "companyId": 2, "location": "Remote", "jobType": "Hybrid", "salary": 110000, "experienceLevel": "Mid", "skills": ["Node"], "postedDate": "2023-10-06T10:00:00Z" },
+    { "id": 12, "title": "Intern Developer", "companyId": 3, "location": "NYC", "jobType": "Onsite", "salary": 50000, "experienceLevel": "Internship", "skills": ["JavaScript"], "postedDate": "2023-10-05T10:00:00Z" },
+    { "id": 13, "title": "Cloud Engineer", "companyId": 2, "location": "Seattle", "jobType": "Remote", "salary": 145000, "experienceLevel": "Senior", "skills": ["AWS"], "postedDate": "2023-10-04T10:00:00Z" },
+    { "id": 14, "title": "Frontend Intern", "companyId": 1, "location": "LA", "jobType": "Hybrid", "salary": 45000, "experienceLevel": "Internship", "skills": ["HTML"], "postedDate": "2023-10-03T10:00:00Z" },
+    { "id": 15, "title": "Security Engineer", "companyId": 3, "location": "Dallas", "jobType": "Onsite", "salary": 125000, "experienceLevel": "Senior", "skills": ["Security"], "postedDate": "2023-10-02T10:00:00Z" },
+    { "id": 16, "title": "React Native Dev", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 120000, "experienceLevel": "Mid", "skills": ["React"], "postedDate": "2023-10-01T10:00:00Z" },
+    { "id": 17, "title": "UX Researcher", "companyId": 3, "location": "Boston", "jobType": "Hybrid", "salary": 90000, "experienceLevel": "Mid", "skills": ["Research"], "postedDate": "2023-09-30T10:00:00Z" },
+    { "id": 18, "title": "Software Architect", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 170000, "experienceLevel": "Senior", "skills": ["Architecture"], "postedDate": "2023-09-29T10:00:00Z" },
+    { "id": 19, "title": "HR Manager", "companyId": 3, "location": "NYC", "jobType": "Onsite", "salary": 100000, "experienceLevel": "Senior", "skills": ["HR"], "postedDate": "2023-09-28T10:00:00Z" },
+    { "id": 20, "title": "Marketing Specialist", "companyId": 2, "location": "Chicago", "jobType": "Hybrid", "salary": 85000, "experienceLevel": "Mid", "skills": ["Marketing"], "postedDate": "2023-09-27T10:00:00Z" }
+  ],
+  "companies": [
+    { "id": 1, "name": "Tech Solutions Inc.", "size": "1000+", "description": "Tech Company" },
+    { "id": 2, "name": "Cloud Systems", "size": "200+", "description": "Cloud Company" },
+    { "id": 3, "name": "Design Corp", "size": "500+", "description": "Design Company" }
+  ]
+}
