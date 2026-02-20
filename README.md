@@ -61,4 +61,4 @@ http://localhost:5173
 ## Author
 
 Madhumitha Akula
-GitHub: https://github.com/Akulamadhumitha
+GitHub: https://github.com/Akulamadhumitha/Build-a-job-Board-using-React
